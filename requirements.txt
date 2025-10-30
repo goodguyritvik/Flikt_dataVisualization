@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+prophet
+matplotlib
+seaborn
+fpdf
+transformers
+torch
+streamlit
+textblob
